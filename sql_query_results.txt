@@ -1,0 +1,86 @@
+=== Q1_TOP5_CUSTOMERS ===
+customer_id  full_name      city membership_tier  total_purchases_inr  monthly_avg_inr
+   CUST0056  Grace Kim    Mumbai          Silver             49929.34           746.70
+   CUST0039 Jack Zhang Ahmedabad            Gold             49847.27          1810.43
+   CUST0007  Eva Green   Kolkata          Silver             49266.07           691.62
+   CUST0069  Bob Smith Bangalore        Platinum             48384.83           835.18
+   CUST0082  Eva Green Ahmedabad            Gold             48378.06           839.41
+
+=== Q2_MONTHLY_ACQUISITION ===
+registration_month  new_customers  cohort_total_revenue  cohort_avg_revenue
+           2020-01              1               7586.35             7586.35
+           2020-02              1              24450.15            24450.15
+           2020-03              2              50558.18            25279.09
+           2020-04              3              70733.21            23577.74
+           2020-05              3              89337.24            29779.08
+           2020-06              2              38804.95            19402.48
+           2020-07              1              45896.84            45896.84
+           2020-08              1              38538.30            38538.30
+           2020-09              7             146239.81            20891.40
+           2020-10              2              61129.87            30564.93
+           2020-11              1              31431.99            31431.99
+           2020-12              2              72398.59            36199.29
+           2021-01              3              85524.62            28508.21
+           2021-02              2              52320.44            26160.22
+           2021-03              2              30193.45            15096.72
+           2021-04              2              40929.72            20464.86
+           2021-05              1              33342.04            33342.04
+           2021-06              3             116585.59            38861.86
+           2021-07              1               9506.60             9506.60
+           2021-09              4              75106.88            18776.72
+           2021-10              2              37920.16            18960.08
+           2021-11              3              20064.17             6688.06
+           2021-12              4             118773.96            29693.49
+           2022-01              1              35283.37            35283.37
+           2022-02              3              52131.39            17377.13
+           2022-03              2              38273.14            19136.57
+           2022-04              2              17958.60             8979.30
+           2022-05              1              31275.75            31275.75
+           2022-06              2              52069.02            26034.51
+           2022-07              3              72713.96            24237.99
+           2022-08              3              50330.86            16776.95
+           2022-10              1              30131.08            30131.08
+           2022-11              2              39845.74            19922.87
+           2022-12              3              70445.58            23481.86
+           2023-01              2              46878.50            23439.25
+           2023-02              1              27278.87            27278.87
+           2023-03              2              52554.20            26277.10
+           2023-04              2              30029.26            15014.63
+           2023-05              1              44206.74            44206.74
+           2023-06              2              45417.00            22708.50
+           2023-08              2              60228.14            30114.07
+           2023-09              2              82896.95            41448.48
+           2023-10              2              51277.37            25638.68
+           2023-12              3             127151.19            42383.73
+           2024-01              5             102607.33            20521.47
+
+=== Q3_CITY_REVENUE ===
+     city  customer_count  total_revenue_inr  avg_revenue_per_customer  active_customers  active_pct
+    Delhi              30          688483.70                  22949.46                14        46.7
+   Mumbai              11          310553.18                  28232.11                 2        18.2
+Bangalore               9          305862.09                  33984.68                 5        55.6
+Hyderabad              13          269386.05                  20722.00                 5        38.5
+  Chennai              11          261376.07                  23761.46                 4        36.4
+  Kolkata              10          246688.53                  24668.85                 6        60.0
+Ahmedabad               7          198298.28                  28328.33                 4        57.1
+     Pune               9          177709.25                  19745.47                 4        44.4
+
+=== Q4_TIER_PERFORMANCE ===
+membership_tier  customers  avg_age  avg_total_purchases  avg_monthly_spend  avg_tenure_days  retention_rate_pct
+           Gold         48     37.6             25283.46             571.73           1503.0                35.4
+         Silver         33     39.0             24318.77             525.29           1569.0                57.6
+       Platinum         19     34.2             23275.36             444.93           1557.0                42.1
+
+=== Q5_CHURNED_HIGHVALUE ===
+customer_id   full_name      city membership_tier  lifetime_value_inr  days_since_purchase                 email
+   CUST0056   Grace Kim    Mumbai          Silver            49929.34               1951.0     grace@company.org
+   CUST0069   Bob Smith Bangalore        Platinum            48384.83               1398.0       bob@company.org
+   CUST0003 David Brown Hyderabad            Gold            46832.73                786.0 david_brown@gmail.com
+   CUST0020   Frank Lee     Delhi        Platinum            46038.54               1495.0                   NaN
+   CUST0097 David Brown    Mumbai          Silver            45981.74                838.0     david@company.org
+   CUST0004   Eva Green   Chennai            Gold            45656.81               1286.0   eva_green@gmail.com
+   CUST0017 Carol White     Delhi            Gold            44206.74               1013.0     carol@company.org
+   CUST0027  Irene Wang      Pune            Gold            43982.00                566.0  irene_wang@gmail.com
+   CUST0080   Frank Lee Bangalore            Gold            42433.47               1781.0     frank@company.org
+   CUST0018   Grace Kim     Delhi          Silver            40829.33               1483.0                   NaN
+
